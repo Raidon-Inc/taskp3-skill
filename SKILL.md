@@ -41,6 +41,7 @@ name or through `tool_call`. Connect to `/mcp?tools=full` to list every tool.
 | PR lookup | `task_find {prUrl,fields}` (or `pr` / `branch`, optionally `projectId`) |
 | Bulk update | `task_update_many {taskIds,status,dryRun}` |
 | Reply | `task_response_create {taskId,response}` |
+| Reply when the fix is live in prod | `task_response_create {taskId,response,sendWhen:"production"}`; see/edit/cancel with `task_response_held_list`, `task_response_held_update`, `task_response_held_cancel` |
 | Submission state | `task_submission_get/open/close {taskId}` |
 | Delivery | `task_delivery_get {taskId}` |
 

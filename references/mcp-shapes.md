@@ -22,7 +22,9 @@ If a server advertises the old nested schema, use its schema:
 | `task_list` | `{params:{userId},query:{page,limit}}` |
 | `task_list_project` | `{params:{projectId},query:{page,limit}}` |
 | `task_update_many` | `{requestKey,body:{taskIds,status}}` |
-| `task_response_create` | `{requestKey,params:{taskId},body:{response}}` |
+| `task_response_create` | `{requestKey,params:{taskId},body:{response,sendWhen?:"now"\|"production"}}` |
+| `task_response_held_update` | `{requestKey,params:{taskId,heldResponseId},body:{response}}` |
+| `task_response_held_cancel` | `{requestKey,params:{taskId,heldResponseId}}` |
 | `task_submission_open/close` | `{requestKey,params:{taskId}}` |
 | `list_task_pull_requests` | `{taskId,pullRequestDetails?}` |
 | `attach_task_pull_requests` | `{taskId,urls,expectedRevision,requestKey,classification?}` |
