@@ -31,7 +31,7 @@ You have persistent file storage, the same as every org member: `me/` is private
 MCP arguments are flat. For precise shapes and older server compatibility, read
 [MCP shapes](references/mcp-shapes.md). The server lists only core tools by default:
 find others with `tool_search`, read their inputs with `tool_schema`, and call them by
-name or through `tool_call`. Connect to `/mcp?tools=full` to list every tool.
+name or through `tool_call` (reads) or `tool_call_write` (changes). Connect to `/mcp?tools=full` to list every tool.
 
 | Need | MCP arguments |
 |---|---|
