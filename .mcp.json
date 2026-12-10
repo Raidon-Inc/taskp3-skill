@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taskp3": {
+      "type": "http",
+      "url": "https://api.taskp3.com/mcp"
+    }
+  }
+}

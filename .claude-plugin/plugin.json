@@ -1,0 +1,19 @@
+{
+  "name": "taskp3",
+  "version": "2.5.0",
+  "description": "Plan, track and ship work in TaskP3: find, create and update tasks, claim work, link pull requests, reply to triage and check delivery, through the TaskP3 connector or the p3 CLI.",
+  "author": {
+    "name": "Raidon, Inc.",
+    "url": "https://www.taskp3.com"
+  },
+  "homepage": "https://www.taskp3.com",
+  "repository": "https://github.com/Raidon-Inc/taskp3-skill",
+  "license": "MIT",
+  "keywords": [
+    "taskp3",
+    "tasks",
+    "project-management",
+    "triage",
+    "pull-requests"
+  ]
+}
