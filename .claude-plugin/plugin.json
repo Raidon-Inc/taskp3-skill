@@ -1,6 +1,6 @@
 {
   "name": "taskp3",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "description": "Plan, track and ship work in TaskP3: find, create and update tasks, claim work, link pull requests, reply to triage and check delivery, through the TaskP3 connector or the p3 CLI.",
   "author": {
     "name": "Raidon, Inc.",

@@ -5,6 +5,7 @@ description: Create, find, update, and synchronize TaskP3 tasks through MCP or t
 # TaskP3
 
 Use connected TaskP3 MCP tools first. Fall back to `p3 --json` if MCP is unavailable.
+Hosted P3 agents have the tools connected already; their short guide is `--reference hosted`.
 For the commands below, use CLI 1.0.0+ and its matching API deployment.
 Use `p3 skill print` for this version's core, or `--reference mcp-shapes` for a reference.
 For picking, starting, verifying, opening PRs and finishing, read [the agent loop](references/agent-loop.md).
@@ -44,6 +45,11 @@ name or through `tool_call` (reads) or `tool_call_write` (changes). Connect to `
 | Reply when the fix is live in prod | `task_response_create {taskId,response,sendWhen:"production"}`; see/edit/cancel with `task_response_held_list`, `task_response_held_update`, `task_response_held_cancel` |
 | Submission state | `task_submission_get/open/close {taskId}` |
 | Delivery | `task_delivery_get {taskId}` |
+| Person or agent | `people_get {person}` (ID, username or @handle) |
+| Web link | `link_get {user}` (or `agent`, `task`, `project`, `conversation`, `page`); CLI `p3 link --user @handle` |
+
+- Every person, agent, task, project and conversation has a web link: results carry it as `url`.
+  When you mention one to someone, include its link.
 
 - Prefer `fields:"id,name,status"`; request `descriptionText` or `descriptionMarkdown`
   when descriptions matter. List field `description` retains Slate; agent task get defaults to Markdown.
